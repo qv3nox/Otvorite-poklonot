@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+  <meta charset="UTF-8">
+  <title>Dhuraki i bonusi</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #fff);
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+    h1 { color: #d63384; }
+    .buttons { display: flex; flex-direction: column; gap: 8px; }
+    .gift-button {
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      background: #ff69b4;
+      color: white;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .gift-button:hover { background: #e055a1; }
+    .gift-text {
+      font-size: 15px;
+      line-height: 1.6;
+      background: #fff0f6;
+      border-radius: 12px;
+      padding: 14px;
+      margin-top: 20px;
+      white-space: pre-line;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <h1>✨ Dobredojdovte! Podgotviv unikatni dhuraki i bonusi za vas! 🎁  
+  Kliknete na kopceto, otvorite ja svojata nagrada i napravete screenshot. Neka sreḱata bide na vasha strana! 🎉✨</h1>
+
+  <div class="buttons">
+    <button class="gift-button" onclick="openGift(1)">Dhurak 1</button>
+    <button class="gift-button" onclick="openGift(2)">Dhurak 2</button>
+    <button class="gift-button" onclick="openGift(3)">Dhurak 3</button>
+    <button class="gift-button" onclick="openGift(4)">Dhurak 4</button>
+    <button class="gift-button" onclick="openGift(5)">Dhurak 5</button>
+  </div>
+
+  <div id="gift-text" class="gift-text"></div>
+</div>
+
+<script>
+const gifts = {
+  1: `⏳ Ako investirate so mene vo narednite dva chasa, na vashata krajna dobitka ḱe bidat dodadeni +300$.  
+Ova e momentalen rast koj go zasiluva vashiot rezultat bez nikakvi dopolnitelni aktivnosti.`,
+
+  2: `📈 Ako investirate najmalku tri pati nedelno, togash sekoe naredno tri-nedelno razdobje ḱe vi dodavam +60% na vashata krajna dobitka po sekoja investicija.`,
+
+  3: `🌟 Ako nikogash ne ste investirale so mene, denes vazi maksimalen bonus za pocetnici.  
+Po prvata investicija dobivate dvostruka dobitka: vashata zarabotka + mojot podarok vo istiot iznos.  
+Kraen rezultat — dobitka ×2.`,
+
+  4: `🎁 Vie go vnesuvate vashiot depozit — sistemot avtomatski go zgolemuva za 50%.  
+Edinstveno pravilo: depozitot ne smее da bide pod minimalniot prag za vlez.`,
+
+  5: `⚡️ Sistemot go aktivira rezhimot na zabreno startuvanje — vashata prva dobitka pristignuva mnogu pobrzo od voobicajeno.  
+Vremeto na chekanje se skratuva i rezultatite gi gledate mnogu porano.`
+};
+
+function openGift(num) {
+  document.getElementById("gift-text").innerText = gifts[num];
+}
+</script>
+
+</body>
+</html>
